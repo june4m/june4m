@@ -6,7 +6,6 @@
 
 <p align="center">
   <strong>Forward Deploy Engineer @ Axen</strong><br />
-  AI &amp; GenAI · AWS Cloud · Backend &amp; DevOps
 </p>
 
 <p align="center">
