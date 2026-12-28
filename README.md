@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/ocean-skills.svg" alt="AI and GenAI, AWS Cloud, Backend, DevOps" width="586" />
+  <img src="assets/ocean-skills.svg" alt="AI Engineer" width="586" />
 </p>
 
 I'm a **Forward Deploy Engineer at Axen** and a final-year Software Engineering student at FPT University, focused on building AI-powered applications and cloud-based solutions. My experience spans generative AI, retrieval-augmented generation (RAG), vector search, backend development, and DevOps through academic projects, hackathons, and the First Cloud AI Journey program.
