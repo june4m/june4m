@@ -26,7 +26,6 @@ I'm interested in designing scalable, secure, reliable, and cost-efficient cloud
 ## 🐚 About me
 
 - 🌊 Working as a **Forward Deploy Engineer at Axen**.
-
 - 🎓 Studying Software Engineering at **FPT University** — GPA: **3.2**.
 - ☁️ Gaining hands-on AWS and DevOps experience through the **First Cloud AI Journey program**.
 - 🤖 Building with **Amazon Bedrock, RAG, vector search, and agentic AI**.
@@ -51,7 +50,7 @@ I'm interested in designing scalable, secure, reliable, and cost-efficient cloud
 ### [SignalScout](https://github.com/VectorisLabs/SignalScout)
 
 **Full Stack & GenAI Engineer · Team of 6**<br />
-**Runner up**
+**Runner-Up — Built with AWS track, Agentic AI Build Week**
 
 An agentic AI system that investigates public evidence of corporate restructuring and recommends a decision posture: **MAINTAIN**, **ADAPT**, or **ACCELERATE**. Recommendations are grounded in approved evidence with temporal validation, while scoring and readiness are computed deterministically in code.
 
@@ -79,10 +78,7 @@ An AI content-automation system that turns a prompt into SEO articles and publis
 
 ## 🏆 Team achievements
 
-- 🥈 **Runner up**
-- 🥇 **1st Place**, PiedTeam Hackathon — grading automation solution.
-- 🏅 **Top 10**, MUGVN × MongoDB Mini Hackathon — CV-based job recommendations using vector search.
-- 🚀 **VND 50 million in seed investment** from FPT University at the Startup Pitching Competition for **POSTA Solution**.
+- 🥈 **Runner-Up**, Built with AWS track — Agentic AI Build Week.
 
 ## 💼 Experience
 
