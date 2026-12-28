@@ -62,19 +62,6 @@ An agentic AI system that investigates public evidence of corporate restructurin
 
 [Watch the demo](https://www.youtube.com/watch?v=c9ZgQTMOngM)
 
-### [POSTA — WordPress Content Automation](https://github.com/KnightChovy/POSTA-solution)
-
-**Backend & DevOps · Team of 5**
-
-An AI content-automation system that turns a prompt into SEO articles and publishes them across multiple WordPress sites.
-
-- Developed backend services integrating LLM content generation and the WordPress REST API.
-- Built an asynchronous p-queue pipeline with real-time progress tracking for batch content generation.
-- Integrated n8n workflows, MongoDB, and JWT authentication.
-- Containerized the database with Docker to support reproducible local and deployment environments.
-
-**Stack:** Node.js, Express.js, MongoDB, Mongoose, React, TypeScript, Vite, Tailwind CSS, Docker, n8n, WordPress REST API, OpenAI SDK with DeepSeek, JWT, p-queue, Zod.
-
 ## 🏆 Team achievements
 
 - 🥈 **Runner-Up**, Built with AWS track — Agentic AI Build Week.
