@@ -1,15 +1,11 @@
 <p align="center">
-  <img src="assets/ocean-banner.gif" alt="Nguyễn Công Minh — Forward Deploy Engineer at Axen, with gently animated ocean waves" width="100%" />
+  <img src="assets/ocean-wave.gif" alt="Nguyễn Công Minh — Forward Deploy Engineer at Axen, with rolling ocean waves, seafoam, shells and a starfish" width="100%" />
 </p>
 
 <h1 align="center">Hi, I'm Nguyễn Công Minh 🌊</h1>
 
 <p align="center">
   <strong>Forward Deploy Engineer @ Axen</strong><br />
-</p>
-
-<p align="center">
-  <img src="assets/ocean-skills.svg" alt="AI Engineer" width="586" />
 </p>
 
 I'm a **Forward Deploy Engineer at Axen** and a final-year Software Engineering student at FPT University, focused on building AI-powered applications and cloud-based solutions. My experience spans generative AI, retrieval-augmented generation (RAG), vector search, backend development, and DevOps through academic projects, hackathons, and the First Cloud AI Journey program.
